@@ -54,7 +54,7 @@ uniform bool Debug <
 // ================================ Parameters ================================
 static const float  AA_STRENGTH          = 1.0f;
 static const float  RELATIVE_KNEE        = 0.005f;
-static const float  NORMALIZED_DIST      = 3.5f;
+static const float  NORMALIZED_DIST      = 4.0f;
 static const float  COLOR_SENSITIVITY    = 8.0f;
 static const float  DIRECTION_ALIGNMENT_MIN = 0.7f;
 static const float  MIN_COHERENCE        = 0.08f;
