@@ -23,7 +23,6 @@ The 5-tap profile `{1, 4, 6, 4, 1}` is row 4 of Pascal's triangle, and its digit
 The 7-tap profile `{1, 3, 6, 7, 6, 3, 1}` read as a decimal digit string is from `1367631 = 111³`.
 
 | | |
-|---|---|
 | **11⁴** = 14641 | **111³** = 1367631 |
 
 Both are digit-palindromes whose entries are the coefficients that weight the taps. The row sums `16` and `27` are the normalizers used in the shader, and their squares `16² = 256` and `27² = 729` are the denominators in the tensor accumulation loops.
